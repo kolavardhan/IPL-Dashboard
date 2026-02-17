@@ -1,0 +1,75 @@
+.loader-box {
+  height: 100vh;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+}
+
+.teamMatches-bg {
+  padding-top: 20px;
+  padding-bottom: 20px;
+  min-height: 100vh;
+  max-height: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-family: Bree Serif;
+}
+
+
+.teamBanner-img {
+    height: 230px;
+    width: 85%;
+    border-radius: 10px;
+}
+
+.teamMatches-text {
+    color: #ffffff;
+    width: 85%;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.recent-matches-container {
+  list-style-type: none;
+  padding-left: 0;
+  height: auto;
+  width: 85%;
+  display: flex;
+  flex-direction: row;
+  gap: 50px;
+  flex-wrap: wrap;
+}
+
+.rcb {
+  background-image: linear-gradient(to bottom, #a4261d, #1e293b);
+}
+
+.csk {
+  background-image: linear-gradient(to bottom, #f7db00, #1e293b);
+}
+
+.mi {
+  background-image: linear-gradient(to bottom, #13418b, #1e293b);
+}
+
+.kkr {
+  background-image: linear-gradient(to bottom, #3b215d, #1e293b);
+}
+
+.dc {
+  background-image: linear-gradient(to bottom, #4f5db0, #1e293b);
+}
+
+.rr {
+  background-image: linear-gradient(to bottom, #da237b, #1e293b);
+}
+
+.sh {
+  background-image: linear-gradient(to bottom, #f26d22, #1e293b);
+}
+
+.kxp {
+  background-image: linear-gradient(to bottom, #d71920, #84171b);
+}

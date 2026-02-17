@@ -1,0 +1,29 @@
+.teamCardItem {
+    height: 150px;
+    width: 350px;
+    border: 1.5px solid #ffffff;
+    background-color: #ffffff33;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.teamCard-img {
+    height: 120px;
+    width: 120px;
+    margin-left: 25px;
+    margin-right: 10px;
+}
+
+.teamCard-name {
+    color: #ffffff;
+    font-size: 26px;
+    font-weight: bold;
+    width: 250px;
+}
+
+.teamCardLink {
+    text-decoration: none;
+    cursor: pointer;
+}
